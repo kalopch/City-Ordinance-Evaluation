@@ -1,0 +1,5 @@
+{
+  "name": "CivicLens Ordinance Analyzer",
+  "description": "A professional tool powered by Gemini 2.5 Flash to analyze city ordinances for clarity, vagueness, strictness, and societal impact.",
+  "requestFramePermissions": []
+}
